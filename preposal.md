@@ -46,11 +46,11 @@ Separating completed and incomplete assignments.
 
 In a sentence (or list of features), define a BEST outcome for your final project. I.e., what do you HOPE to accomplish before the final project's deadline?
 TODO: My ideal goal is to create a more complete task management program with additional features, including:
+
 Saving assignment information in a file.
 Loading previously saved assignments when the program starts.
-Organizing assignments by their deadlines.
 Displaying a summary of completed and incomplete assignments.
-
+Separating completed and incomplete assignments for easier organization.
 
 In a paragraph or more, outline your next steps. What new skills will you need to acquire? What topics will you need to research? If working with one of two classmates, who will do what?
 TODO: First, I will review the basic Python concepts I have learned in class, including variables, input and output, conditional statements, and loops. Next, I will learn how to use lists to store multiple assignments and functions to organize my code. After implementing the basic features, I will practice adding, viewing, and updating assignments. I will also research basic file handling to learn how to save and load assignment information. Finally, I will test the program, fix errors, and improve its functionality. Since this is my first Python course, I plan to focus on understanding each part of the code and building the project step by step.
