@@ -101,6 +101,8 @@ I would also like to create a graphical user interface (GUI) so users can intera
 
 Video Demonstration:
 
+https://drive.google.com/file/d/1f1oGoH7RoxObi2GEJZuxsz8NYPM985hR/view?usp=sharing
+
 In my Zoom video, I walk through my code, explain the main features of the program, and talk about some of the challenges I faced while working on this project.
 
 Thank you for checking out my project!
